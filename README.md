@@ -1,8 +1,8 @@
 # 💫 About Me:
-- 🔭 Сейчас работаю над **GarlicTransfer** (Русская сборка + Простой режим для PS5)
-- 🌱 Прокачиваюсь, дорабатывая и форкая open-source проекты
-- 💬 Спрашивайте интересующие вас вопросы
-- ⚡ Факт: превращаю сложный консольный софт в удобные программы в один клик
+🔭 Сейчас работаю над **GarlicTransfer** (Русская сборка + Простой режим для PS5)<br>
+🌱 Прокачиваюсь, дорабатывая и форкая open-source проекты<br>
+💬 Спрашивайте интересующие вас вопросы<br>
+⚡ Факт: превращаю сложный консольный софт в удобные программы в один клик
 
 
 
@@ -10,8 +10,7 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=1jkeey&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=1jkeey&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=1jkeey&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://streak-stats.demolab.com/?user=1jkeey&theme=tokyonight&hide_border=false)
 
 ---
-[![](https://komarev.com/ghpvc/?username=1jkeey&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=1jkeey&icon=0&color=blueviolet)](https://visitcount.itsvg.in)
