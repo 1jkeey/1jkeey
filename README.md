@@ -12,5 +12,11 @@
 ![](https://github-readme-stats.shion.dev/api?username=1jkeey&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=1jkeey&theme=tokyonight&hide_border=false)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1jkeey/1jkeey/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/1jkeey/1jkeey/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/1jkeey/1jkeey/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ---
 ![](https://komarev.com/ghpvc/?username=1jkeey&icon=0&color=blueviolet)
