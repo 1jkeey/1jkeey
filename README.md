@@ -1,5 +1,5 @@
 # 💫 About Me:
-![Donate](https://shields.io/badge/Донат-Не_нужен,_всё_бесплатно_и_open--source_☕-2ea44f?style=for-the-badge)
+[![Donate](https://img.shields.io/badge/🍩_Донат-Не_нужен,_всё_бесплатно._Но_звёздочке_буду_рад_⭐-2ea44f?style=for-the-badge)](https://github.com/1jkeey/GarlicTransfer)
 
 🔭 Сейчас работаю над **GarlicTransfer** (Русская сборка + Простой режим для PS5)<br>
 🌱 Прокачиваюсь, дорабатывая и форкая open-source проекты<br>
