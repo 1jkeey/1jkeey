@@ -13,4 +13,4 @@
 ![](https://streak-stats.demolab.com/?user=1jkeey&theme=tokyonight&hide_border=false)
 
 ---
-[![](https://komarev.com/ghpvc/?username=1jkeey&icon=0&color=blueviolet)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=1jkeey&icon=0&color=blueviolet)
