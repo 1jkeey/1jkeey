@@ -1,22 +1,17 @@
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
+# 💫 About Me:
+- 🔭 Сейчас работаю над **GarlicTransfer** (Русская сборка + Простой режим для PS5)
+- 🌱 Прокачиваюсь, дорабатывая и форкая open-source проекты
+- 💬 Спрашивайте интересующие вас вопросы
+- ⚡ Факт: превращаю сложный консольный софт в удобные программы в один клик
 
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
 
-  <br/>
 
-  <p>
-    <img src="https://shields.io" alt="Python" />
-    <img src="https://shields.io" alt="JavaScript" />
-    <img src="https://shields.io" alt="Tauri" />
-    <img src="https://shields.io" alt="PS5" />
-  </p>
-</div>
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=1jkeey&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=1jkeey&theme=tokyonight&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=1jkeey&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-
-### 🚀 Главный проект
-
-* **[GarlicTransfer (Русская сборка + Простой режим)](https://github.com/1jkeey/GarlicTransfer)** — автономная утилита на Tauri и Python для переноса, резервного копирования и редактирования сохранений PS5 на ПК по локальной сети без взлома консоли.
+[![](https://komarev.com/ghpvc/?username=1jkeey&icon=0&color=0)](https://visitcount.itsvg.in)
